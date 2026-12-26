@@ -1,10 +1,6 @@
 import numpy as np
 
-large_2d_array = np.random.rand(10000, 10000)
+rng = np.random.default_rng(45)
+matrix = rng.integers(0, 5 * 5 * 10, size=(5, 5))
 
-np.save("sample2dmatrix.npy", large_2d_array)
-
-#load the saved array
-data = np.load("sample2dmatrix.npy")
-print("Shape:", data.shape)
-print("Data type:", data.dtype)
+print(matrix)
